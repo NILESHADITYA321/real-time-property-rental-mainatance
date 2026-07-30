@@ -1,0 +1,6 @@
+{
+  "name": "Real-Time Property & Amenity Management",
+  "description": "Full-stack property rental, maintenance request tracking, and amenity booking platform with role-based access control and conflict prevention.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
