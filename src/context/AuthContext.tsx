@@ -33,12 +33,14 @@ export const AuthProvider: React.FC<{ children: ReactNode }> = ({ children }) =>
       const savedUser = localStorage.getItem('proppulse_user');
       if (savedUser) {
         try {
-          setCurrentUser(JSON.parse(savedUser));
+          const parsed = JSON.parse(savedUser);
+          const matchedUser = users.find(u => u.id === parsed?.id);
+          setCurrentUser(matchedUser || users.find(u => u.role === 'tenant') || users[0] || null);
         } catch {
-          setCurrentUser(users[0] || null);
+          setCurrentUser(users.find(u => u.role === 'tenant') || users[0] || null);
         }
       } else if (users.length > 0) {
-        // Default to Tenant (Aarav Sharma)
+        // Default to Tenant (Nilesh Aditya)
         setCurrentUser(users.find(u => u.role === 'tenant') || users[0]);
       }
     }).catch(err => console.error('Failed to load users:', err));

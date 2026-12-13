@@ -106,7 +106,7 @@ export const TenantDashboard: React.FC<TenantDashboardProps> = ({
               Resident Portal • {currentUser?.unitNumber || 'Unit 302'}
             </div>
             <h1 className="text-2xl sm:text-3xl font-bold tracking-tight text-white">
-              Welcome Back, {currentUser?.name || 'Aarav'}
+              Welcome Back, {currentUser?.name || 'Nilesh Aditya'}
             </h1>
             <p className="text-slate-400 text-xs sm:text-sm mt-1 max-w-xl">
               {property ? property.name : 'Sunset Heights Luxury Apartments'} • {property ? property.location : 'Downtown District'}

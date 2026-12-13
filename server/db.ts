@@ -17,14 +17,14 @@ class MockDatabase {
   users: User[] = [
     {
       id: 'usr-tenant-1',
-      name: 'Aarav Sharma',
+      name: 'Nilesh Aditya',
       email: 'tenant@proppulse.com',
       role: 'tenant',
       phone: '+91 98765 43210',
       propertyId: 'prop-1',
       propertyName: 'Sunset Heights Luxury Apartments',
       unitNumber: 'Unit 302',
-      avatarUrl: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=200'
+      avatarUrl: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=200'
     },
     {
       id: 'usr-tenant-2',
@@ -39,11 +39,11 @@ class MockDatabase {
     },
     {
       id: 'usr-owner-1',
-      name: 'Nilesh Aditya',
+      name: 'Aarav Sharma',
       email: 'owner@proppulse.com',
       role: 'owner',
       phone: '+91 99000 11223',
-      avatarUrl: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=200'
+      avatarUrl: 'https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&q=80&w=200'
     },
     {
       id: 'usr-staff-1',
@@ -81,7 +81,7 @@ class MockDatabase {
       address: '1200 Grand Avenue, Metropolis, CA 90210',
       description: 'Modern high-rise residential complex featuring panoramic skyline views, smart home access, and premium resort amenities.',
       ownerId: 'usr-owner-1',
-      ownerName: 'Nilesh Aditya',
+      ownerName: 'Aarav Sharma',
       totalUnits: 24,
       occupiedUnits: 22,
       monthlyRent: 45000,
@@ -97,7 +97,7 @@ class MockDatabase {
       address: '450 Ocean Boulevard, Coastal City, CA 90212',
       description: 'Serene oceanfront condomium building featuring state-of-the-art fitness center, co-working space, and private beach access.',
       ownerId: 'usr-owner-1',
-      ownerName: 'Nilesh Aditya',
+      ownerName: 'Aarav Sharma',
       totalUnits: 16,
       occupiedUnits: 14,
       monthlyRent: 65000,
@@ -113,7 +113,7 @@ class MockDatabase {
       address: '88 Oakwood Drive, Midtown, CA 90215',
       description: 'Spacious multi-family residential neighborhood with lush courtyard gardens, pickleball court, and dedicated dog park.',
       ownerId: 'usr-owner-1',
-      ownerName: 'Nilesh Aditya',
+      ownerName: 'Aarav Sharma',
       totalUnits: 30,
       occupiedUnits: 28,
       monthlyRent: 35000,
@@ -218,7 +218,7 @@ class MockDatabase {
       propertyName: 'Sunset Heights Luxury Apartments',
       unitNumber: 'Unit 302',
       tenantId: 'usr-tenant-1',
-      tenantName: 'Aarav Sharma',
+      tenantName: 'Nilesh Aditya',
       issueTitle: 'Water leak under kitchen sink',
       description: 'Continuous dripping pipe under the main kitchen sink cabinet. Water is starting to puddle on wood floor.',
       priority: 'High',
@@ -235,15 +235,15 @@ class MockDatabase {
           id: 'tl-1',
           status: 'Pending',
           date: new Date(Date.now() - 3600000 * 5).toISOString(),
-          note: 'Request created by tenant Aarav Sharma.',
-          updatedBy: 'Aarav Sharma'
+          note: 'Request created by tenant Nilesh Aditya.',
+          updatedBy: 'Nilesh Aditya'
         },
         {
           id: 'tl-2',
           status: 'Assigned',
           date: new Date(Date.now() - 3600000 * 4).toISOString(),
           note: 'Assigned to Vikram Singh (HVAC & Plumbing specialist).',
-          updatedBy: 'Nilesh Aditya'
+          updatedBy: 'Aarav Sharma'
         },
         {
           id: 'tl-3',
@@ -284,7 +284,7 @@ class MockDatabase {
           status: 'Assigned',
           date: new Date(Date.now() - 3600000 * 1).toISOString(),
           note: 'Assigned to Vikram Singh. Scheduled for site visit today at 3:00 PM.',
-          updatedBy: 'Nilesh Aditya'
+          updatedBy: 'Aarav Sharma'
         }
       ]
     },
@@ -294,7 +294,7 @@ class MockDatabase {
       propertyName: 'Sunset Heights Luxury Apartments',
       unitNumber: 'Unit 302',
       tenantId: 'usr-tenant-1',
-      tenantName: 'Aarav Sharma',
+      tenantName: 'Nilesh Aditya',
       issueTitle: 'Balcony sliding door latch loose',
       description: 'The safety lock latch on the balcony door does not align smoothly when closing.',
       priority: 'Low',
@@ -312,7 +312,7 @@ class MockDatabase {
           status: 'Pending',
           date: new Date(Date.now() - 86400000 * 2).toISOString(),
           note: 'Request created.',
-          updatedBy: 'Aarav Sharma'
+          updatedBy: 'Nilesh Aditya'
         },
         {
           id: 'tl-7',
@@ -340,7 +340,7 @@ class MockDatabase {
       propertyId: 'prop-1',
       propertyName: 'Sunset Heights Luxury Apartments',
       userId: 'usr-tenant-1',
-      userName: 'Aarav Sharma',
+      userName: 'Nilesh Aditya',
       userUnit: 'Unit 302',
       bookingDate: new Date().toISOString().split('T')[0], // Today
       startTime: '14:00',
@@ -402,7 +402,7 @@ class MockDatabase {
     {
       id: 'act-1',
       userId: 'usr-tenant-1',
-      userName: 'Aarav Sharma',
+      userName: 'Nilesh Aditya',
       role: 'tenant',
       action: 'Submitted Request',
       details: 'Created maintenance request #maint-101 for kitchen leak',
@@ -411,7 +411,7 @@ class MockDatabase {
     {
       id: 'act-2',
       userId: 'usr-owner-1',
-      userName: 'Nilesh Aditya',
+      userName: 'Aarav Sharma',
       role: 'owner',
       action: 'Assigned Staff',
       details: 'Assigned Vikram Singh to request #maint-101',

@@ -10,14 +10,14 @@ export const RoleSwitcher: React.FC = () => {
     {
       role: 'tenant',
       label: 'Tenant',
-      user: 'Aarav Sharma (Unit 302)',
+      user: 'Nilesh Aditya (Unit 302)',
       icon: <UserCheck className="w-4 h-4" />,
       bg: 'hover:bg-emerald-50 text-emerald-700 dark:text-emerald-300'
     },
     {
       role: 'owner',
       label: 'Property Owner',
-      user: 'Nilesh Aditya',
+      user: 'Aarav Sharma',
       icon: <Building2 className="w-4 h-4" />,
       bg: 'hover:bg-indigo-50 text-indigo-700 dark:text-indigo-300'
     },
